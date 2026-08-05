@@ -5,18 +5,19 @@ html
         meta(name="viewport" content="width=device-width, initial-scale=1")
         link(rel="stylesheet", href="/css/style.css")
     body
-        h1 Pets
-        p
-            a(href="/update-cobj") Add to this table
-        table
-            thead
-                tr
-                    th Name
-                    th Species
-                    th Breed
-            tbody
-                each pet in data
+        .page-center.page-center--wide
+            h1 Pets
+            p
+                a.btn(href="/update-cobj") Add to this table
+            table
+                thead
                     tr
-                        td #{pet.properties.name}
-                        td #{pet.properties.species}
-                        td #{pet.properties.breed}
+                        th Name
+                        th Species
+                        th Breed
+                tbody
+                    each pet in data
+                        tr
+                            td #{pet.properties.name}
+                            td #{pet.properties.species}
+                            td #{pet.properties.breed}

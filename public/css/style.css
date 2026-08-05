@@ -14,6 +14,92 @@ p {
     margin: 0 1rem 1rem;
 }
 
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.25rem;
+    background-color: #ff7a59;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+    background-color: #e66a4e;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.16);
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.btn-back {
+    background-color: transparent;
+    color: #33475b;
+    border: 1px solid #cbd6e2;
+    box-shadow: none;
+    margin-bottom: 1.25rem;
+}
+
+.btn-back:hover {
+    background-color: #f5f8fa;
+    color: #33475b;
+    border-color: #7c98b6;
+    box-shadow: none;
+}
+
+.page-center {
+    max-width: 520px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.page-center h1 {
+    margin: 0 0 1.25rem;
+}
+
+.page-center .form-wrapper {
+    text-align: left;
+    margin: 0 auto;
+}
+
+.page-center input[type="text"],
+.page-center select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem 0.65rem;
+    border: 1px solid #cbd6e2;
+    border-radius: 6px;
+}
+
+.page-center input[type="submit"] {
+    width: 100%;
+    margin-top: 1.25rem;
+    cursor: pointer;
+    border: none;
+}
+
+.page-center--wide {
+    max-width: 800px;
+}
+
+.page-center--wide p {
+    margin: 0 0 1.25rem;
+}
+
+.page-center--wide table {
+    margin: 0 auto;
+    width: 100%;
+    max-width: none;
+    text-align: left;
+}
+
 table {
     margin: 1rem;
     border-collapse: collapse;
@@ -73,8 +159,16 @@ select {
 }
 
 input[type="submit"] {
-    background-color: lightgrey;
+    background-color: #ff7a59;
+    color: #fff;
     border: none;
-    padding: .375rem 1rem;
+    padding: .6rem 1rem;
     margin-top: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #e66a4e;
 }
