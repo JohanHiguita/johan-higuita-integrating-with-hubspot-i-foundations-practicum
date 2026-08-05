@@ -1,0 +1,27 @@
+doctype html
+html
+    head
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Create a new Pet
+        p
+            a(href="/") Return to the homepage
+        .form-wrapper
+            form(method="POST" action="/update-cobj")
+                label(for="name") Name
+                input#name(type="text" name="name" required)
+
+                label(for="species") Species
+                select#species(name="species" required)
+                    option(value="" disabled selected) Select a species
+                    option(value="dog") Dog
+                    option(value="cat") Cat
+                    option(value="bird") Bird
+                    option(value="other") Other
+
+                label(for="breed") Breed
+                input#breed(type="text" name="breed")
+
+                input(type="submit" value="Create")
