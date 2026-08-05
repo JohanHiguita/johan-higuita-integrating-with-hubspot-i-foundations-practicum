@@ -10,6 +10,27 @@ h1 {
     margin: 1rem;
 }
 
+p {
+    margin: 0 1rem 1rem;
+}
+
+table {
+    margin: 1rem;
+    border-collapse: collapse;
+    width: calc(100% - 2rem);
+    max-width: 800px;
+}
+
+th, td {
+    border: 1px solid lightgrey;
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+}
+
+th {
+    background-color: #f5f5f5;
+}
+
 .cards {
     display: flex;
     align-items: center;
@@ -40,13 +61,14 @@ h1 {
     box-shadow: 3px 2px 6px lightgrey;
 }
 
-label, input {
+label, input, select {
     margin-top: 5px;
     display: block;
     font-size: inherit;
 }
 
-input[type="text"] {
+input[type="text"],
+select {
     padding: .25rem;
 }
 
