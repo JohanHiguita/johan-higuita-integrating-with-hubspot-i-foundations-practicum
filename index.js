@@ -14,10 +14,15 @@ app.use(express.json());
 // * Please DO NOT INCLUDE the private app access token in your repo. Don't do this practicum in your normal account.
 const PRIVATE_APP_ACCESS = process.env.PRIVATE_APP_ACCESS;
 
+if (!PRIVATE_APP_ACCESS) {
+    console.error('Missing PRIVATE_APP_ACCESS. Set it in .env or as an environment variable.');
+    process.exit(1);
+}
+
 // TODO: ROUTE 1 - Create a new app.get route for the homepage to call your custom object data. Pass this data along to the front-end and create a new pug template in the views folder.
 
 app.get('/', async (req, res) => {
-    const pets = 'https://api.hubspot.com/crm/v3/objects/2-67019000?properties=name,species,breed';
+    const pets = 'https://api.hubapi.com/crm/v3/objects/2-67019000?properties=name,species,breed';
     const headers = {
         Authorization: `Bearer ${PRIVATE_APP_ACCESS}`,
         'Content-Type': 'application/json'
@@ -109,4 +114,4 @@ app.post('/update', async (req, res) => {
 
 
 // * Localhost
-app.listen(3001, () => console.log('Listening on http://localhost:3001'));
+app.listen(3000, () => console.log('Listening on http://localhost:3000'));
